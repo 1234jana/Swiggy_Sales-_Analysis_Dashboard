@@ -3,8 +3,6 @@ Swiggy Sales Analysis Dashboard using Excel, Pivot Tables, and interactive dashb
 
 Swiggy Sales Analysis | Interactive Excel Dashboard | Pivot Tables, Slicers & Data Visualization
 
-[Swiggy Sales Analysis Dashboard](https://claude.ai/chat/Swiggy_Sales__Analysis_Dashboard.png)
-
 ## Project Overview
 
 This project presents an interactive Excel dashboard developed to analyze Swiggy food-delivery sales and customer ratings using 197,430 order records from 1 January to 31 August 2025.
