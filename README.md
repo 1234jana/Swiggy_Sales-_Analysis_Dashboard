@@ -1,13 +1,11 @@
-# Swiggy_Sales-_Analysis_Dashboard
-Swiggy Sales Analysis Dashboard using Excel, Pivot Tables, and interactive dashboards to analyze ₹53.01M sales, 197K orders, customer ratings, restaurant performance, and sales trends (Jan–Aug 2025).
-
+# Swiggy_Sales_Analysis_Dashboard
 Swiggy Sales Analysis | Interactive Excel Dashboard | Pivot Tables, Slicers & Data Visualization
+
+![Swiggy Sales Analysis Dashboard](Swiggy_Sales__Analysis_Dashboard.png)
 
 ## Project Overview
 
 This project presents an interactive Excel dashboard developed to analyze Swiggy food-delivery sales and customer ratings using 197,430 order records from 1 January to 31 August 2025.
-
-
 
 The dashboard provides insights into monthly, daily and weekly sales trends, city and state performance, Veg and Non-Veg sales, top restaurants and customer ratings. It helps identify business opportunities and supports data-driven decision-making.
 
@@ -83,5 +81,5 @@ Users can interact with the dashboard using the following slicers:
 
 **Janarthanan K**
 
-- LinkedIn: [https://linkedin.com/in/janarthanan-k-1804ab236](https://linkedin.com/in/janarthanan-k-1804ab236)
-- GitHub: [https://github.com/1234jana](https://github.com/1234jana) good
+- LinkedIn: https://linkedin.com/in/janarthanan-k-1804ab236
+- GitHub: https://github.com/1234jana
